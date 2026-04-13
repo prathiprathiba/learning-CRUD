@@ -1,7 +1,7 @@
 import express from "express";
 import mysql from "mysql2";
 import dotenv from "dotenv";
-import Movie from "./models/movies_model";
+import Movie from "./models/movies_model.js";
 dotenv.config();
 
 
@@ -99,5 +99,5 @@ app.get("/test", (req, res) => {
 
 // Start server
 app.listen(port, () => {
-    console.log(`SERVER RUNNING ON PORT ${port} 🚀`);
+    console.log(`http://localhost/${port} 🚀`);
 });
