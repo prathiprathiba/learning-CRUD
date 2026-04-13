@@ -1,0 +1,22 @@
+{
+    "type": "module",
+    "dependencies": {
+        "dotenv": "^17.4.1",
+        "express": "^5.2.1",
+        "mysql2": "^3.20.0",
+        "sequelize": "^6.37.8",
+        "sequelize-cli": "^6.6.5"
+    },
+    "name": "learning-backend",
+    "version": "1.0.0",
+    "description": "",
+    "main": "create.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "tablesup": "npx sequelize-cli db:migrate",
+        "prathiba": "node movies.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
