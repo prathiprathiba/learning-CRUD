@@ -1,5 +1,4 @@
 {
-    "type": "module",
     "dependencies": {
         "dotenv": "^17.4.1",
         "express": "^5.2.1",
@@ -14,9 +13,26 @@
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
         "tablesup": "npx sequelize-cli db:migrate",
-        "prathiba": "node movies.js"
+        "server": "node movies.js",
+        "dev": "ts-node src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js"
     },
     "keywords": [],
     "author": "",
-    "license": "ISC"
+    "license": "ISC",
+    "devDependencies": {
+        "@types/express": "^5.0.6",
+        "@types/node": "^25.6.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^6.0.3"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/prathiprathiba/learning-CRUD.git"
+    },
+    "bugs": {
+        "url": "https://github.com/prathiprathiba/learning-CRUD/issues"
+    },
+    "homepage": "https://github.com/prathiprathiba/learning-CRUD#readme"
 }
